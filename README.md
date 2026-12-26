@@ -301,7 +301,7 @@ Deploy to GitHub Pages
 
 **Live demo:** https://kyla-zeit.github.io/thrive/
 
-Note: direct links to client-side routes (for example `/thrive/about`) return the GitHub Pages 404 page until the workflow also copies `dist/index.html` to `dist/404.html`; navigation from the home page works.
+Note: direct links to client-side routes (for example `/thrive/about`) are served through the SPA fallback, as the workflow also copies `dist/index.html` to `dist/404.html`; navigation from the home page works.
 
 ## Project structure
 

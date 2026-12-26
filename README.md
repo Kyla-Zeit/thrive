@@ -294,12 +294,14 @@ npm ci
     ↓
 npm run build
     ↓
-Copy dist/index.html to dist/404.html for direct links, then upload ./dist
+Upload ./dist
     ↓
 Deploy to GitHub Pages
 ```
 
 **Live demo:** https://kyla-zeit.github.io/thrive/
+
+Note: direct links to client-side routes (for example `/thrive/about`) return the GitHub Pages 404 page until the workflow also copies `dist/index.html` to `dist/404.html`; navigation from the home page works.
 
 ## Project structure
 

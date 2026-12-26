@@ -51,7 +51,7 @@ function Contact() {
       <div className="rounded-3xl border border-border bg-card p-10">
         <h2 className="font-display text-3xl mb-8">Send us a message</h2>
         {sent ? (
-          <p className="serif-italic text-2xl text-coral">Thank you — we'll be in touch soon.</p>
+          <p className="serif-italic text-2xl text-coral">Demo only: your message was not sent. Please use the email addresses on this page to contact the organization.</p>
         ) : (
           <form
             onSubmit={(e) => { e.preventDefault(); setSent(true); }}

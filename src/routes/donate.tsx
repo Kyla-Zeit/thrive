@@ -38,7 +38,7 @@ function Donate() {
           <Heart className="w-4 h-4" /> Continue to Donate <ArrowRight className="w-4 h-4" />
         </a>
         <p className="mt-5 text-xs text-muted-foreground text-center">
-          Donations are securely processed through CanadaHelps. Tax receipts issued for gifts of $20 or more.
+          Concept demo: the button above leaves this demo and opens the organization's CanadaHelps donation page, where donations are processed by CanadaHelps. No donation is processed on this demo site.
         </p>
       </div>
     </section>

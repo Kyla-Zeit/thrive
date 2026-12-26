@@ -294,7 +294,7 @@ npm ci
     ↓
 npm run build
     ↓
-Upload ./dist
+Copy dist/index.html to dist/404.html for direct links, then upload ./dist
     ↓
 Deploy to GitHub Pages
 ```
@@ -330,3 +330,7 @@ thrive/
 THRIVE is a **front-end redesign concept**, not a production service platform. Content, service descriptions, campaign references, and outbound links are used to demonstrate information architecture and interaction design.
 
 A production implementation would require organizational review, content governance, accessibility validation, analytics, a staff-managed CMS, secure production forms, donation-provider integration, and any required service-platform integrations.
+
+## Licence
+
+No licence is granted for reuse of this code or content. THRIVE Social Services Society's name, logo, and content belong to their respective owners.

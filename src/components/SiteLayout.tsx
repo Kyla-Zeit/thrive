@@ -309,6 +309,9 @@ function Footer() {
 export default function SiteLayout() {
   return (
     <div className="flex flex-col min-h-screen">
+      <div role="note" style={{ background: "#111827", color: "#fff", padding: "10px 16px", textAlign: "center", fontSize: 14, lineHeight: 1.5, position: "relative", zIndex: 9999 }}>
+        Portfolio concept demo — not affiliated with or endorsed by THRIVE Social Services Society. The contact form does not send messages.
+      </div>
       <Header />
       <main className="flex-1">
         <Outlet />
